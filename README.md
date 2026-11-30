@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-11-29)
+### 🔥 Today's highlights (2026-11-30)
 
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 539 · [273 comments](https://news.ycombinator.com/item?id=50686688)
-- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/) · ▲ 318 · [98 comments](https://news.ycombinator.com/item?id=50676752)
-- [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) · ▲ 213 · [58 comments](https://news.ycombinator.com/item?id=50689389)
-- ["What's Claude's fursona?" and other questions](https://herecomesthemoon.net/2026/11/whats-claudes-fursona/) · ▲ 213 · [216 comments](https://news.ycombinator.com/item?id=50662933)
-- [Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run](https://github.com/RiccardoSottini/AffrescoUI) · ▲ 141 · [95 comments](https://news.ycombinator.com/item?id=50677861)
+- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ▲ 1160 · [550 comments](https://news.ycombinator.com/item?id=50660180)
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ▲ 982 · [391 comments](https://news.ycombinator.com/item?id=50676390)
+- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ▲ 813 · [343 comments](https://news.ycombinator.com/item?id=50664325)
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 582 · [291 comments](https://news.ycombinator.com/item?id=50686688)
+- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) · ▲ 544 · [343 comments](https://news.ycombinator.com/item?id=50643158)
 
 ### 🗂️ Last 14 days
 
+- [2026-11-30](digests/2026/11/2026-11-30.md)
 - [2026-11-29](digests/2026/11/2026-11-29.md)
 - [2026-11-28](digests/2026/11/2026-11-28.md)
 <!--DIGEST:END-->
