@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-01)
 
-- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · ▲ 1033 · [348 comments](https://news.ycombinator.com/item?id=50698797)
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ▲ 996 · [398 comments](https://news.ycombinator.com/item?id=50676390)
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) · ▲ 805 · [404 comments](https://news.ycombinator.com/item?id=50698903)
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 663 · [320 comments](https://news.ycombinator.com/item?id=50686688)
-- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) · ▲ 639 · [596 comments](https://news.ycombinator.com/item?id=50691466)
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · ▲ 592 · [308 comments](https://news.ycombinator.com/item?id=50707834)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · ▲ 428 · [162 comments](https://news.ycombinator.com/item?id=50705136)
+- [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) · ▲ 369 · [103 comments](https://news.ycombinator.com/item?id=50689389)
+- [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china) · ▲ 327 · [158 comments](https://news.ycombinator.com/item?id=50690625)
+- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) · ▲ 285 · [244 comments](https://news.ycombinator.com/item?id=50694304)
 
 ### 🗂️ Last 14 days
 
