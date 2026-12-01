@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-11-30)
+### 🔥 Today's highlights (2026-12-01)
 
-- [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) · ▲ 1160 · [550 comments](https://news.ycombinator.com/item?id=50660180)
-- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ▲ 982 · [391 comments](https://news.ycombinator.com/item?id=50676390)
-- [Claude sabotaging ML research tasks?](https://twitter.com/RealAstropulse/status/2126119408997466389) · ▲ 813 · [343 comments](https://news.ycombinator.com/item?id=50664325)
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 582 · [291 comments](https://news.ycombinator.com/item?id=50686688)
-- [GPT 6.2 Astra Solves a Historical Mystery](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) · ▲ 544 · [343 comments](https://news.ycombinator.com/item?id=50643158)
+- [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) · ▲ 1033 · [348 comments](https://news.ycombinator.com/item?id=50698797)
+- [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) · ▲ 996 · [398 comments](https://news.ycombinator.com/item?id=50676390)
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) · ▲ 805 · [404 comments](https://news.ycombinator.com/item?id=50698903)
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 663 · [320 comments](https://news.ycombinator.com/item?id=50686688)
+- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) · ▲ 639 · [596 comments](https://news.ycombinator.com/item?id=50691466)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-01](digests/2026/12/2026-12-01.md)
 - [2026-11-30](digests/2026/11/2026-11-30.md)
 - [2026-11-29](digests/2026/11/2026-11-29.md)
 - [2026-11-28](digests/2026/11/2026-11-28.md)
