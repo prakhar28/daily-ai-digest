@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-01)
 
-- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · ▲ 592 · [308 comments](https://news.ycombinator.com/item?id=50707834)
-- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · ▲ 428 · [162 comments](https://news.ycombinator.com/item?id=50705136)
-- [Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege](https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/) · ▲ 369 · [103 comments](https://news.ycombinator.com/item?id=50689389)
-- [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china) · ▲ 327 · [158 comments](https://news.ycombinator.com/item?id=50690625)
-- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) · ▲ 285 · [244 comments](https://news.ycombinator.com/item?id=50694304)
+- [Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/) · ▲ 187 · [79 comments](https://news.ycombinator.com/item?id=50707490)
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) · ▲ 148 · [47 comments](https://news.ycombinator.com/item?id=50712416)
+- [Open-source, GPU-first EM simulation and automated meshing for KiCad](https://github.com/0xSufi/fieldforge) · ▲ 100 · [16 comments](https://news.ycombinator.com/item?id=50698780)
+- [Compare AI models side by side in a spreadsheet format](https://gentable.ai/) · ▲ 48 · [12 comments](https://news.ycombinator.com/item?id=50703208)
+- ["Yesterday, OpenRouter users spent more on models from Google than Anthropic"](https://twitter.com/OpenRouter/status/2127441848339988867) · ▲ 44 · [16 comments](https://news.ycombinator.com/item?id=50704827)
 
 ### 🗂️ Last 14 days
 
