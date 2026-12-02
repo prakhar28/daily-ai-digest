@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-01)
+### 🔥 Today's highlights (2026-12-02)
 
-- [Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/) · ▲ 187 · [79 comments](https://news.ycombinator.com/item?id=50707490)
-- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) · ▲ 148 · [47 comments](https://news.ycombinator.com/item?id=50712416)
-- [Open-source, GPU-first EM simulation and automated meshing for KiCad](https://github.com/0xSufi/fieldforge) · ▲ 100 · [16 comments](https://news.ycombinator.com/item?id=50698780)
-- [Compare AI models side by side in a spreadsheet format](https://gentable.ai/) · ▲ 48 · [12 comments](https://news.ycombinator.com/item?id=50703208)
-- ["Yesterday, OpenRouter users spent more on models from Google than Anthropic"](https://twitter.com/OpenRouter/status/2127441848339988867) · ▲ 44 · [16 comments](https://news.ycombinator.com/item?id=50704827)
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) · ▲ 939 · [465 comments](https://news.ycombinator.com/item?id=50698903)
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · ▲ 804 · [437 comments](https://news.ycombinator.com/item?id=50707834)
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 664 · [321 comments](https://news.ycombinator.com/item?id=50686688)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · ▲ 592 · [239 comments](https://news.ycombinator.com/item?id=50705136)
+- [Cryptanalytic result from Anthropic: paper title leaked](https://scottaaronson.blog/?p=10405) · ▲ 558 · [772 comments](https://news.ycombinator.com/item?id=50701252)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-02](digests/2026/12/2026-12-02.md)
 - [2026-12-01](digests/2026/12/2026-12-01.md)
 - [2026-11-30](digests/2026/11/2026-11-30.md)
 - [2026-11-29](digests/2026/11/2026-11-29.md)
