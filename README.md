@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-02)
 
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) · ▲ 939 · [465 comments](https://news.ycombinator.com/item?id=50698903)
-- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · ▲ 804 · [437 comments](https://news.ycombinator.com/item?id=50707834)
-- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890) · ▲ 664 · [321 comments](https://news.ycombinator.com/item?id=50686688)
-- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · ▲ 592 · [239 comments](https://news.ycombinator.com/item?id=50705136)
-- [Cryptanalytic result from Anthropic: paper title leaked](https://scottaaronson.blog/?p=10405) · ▲ 558 · [772 comments](https://news.ycombinator.com/item?id=50701252)
+- [Anthropic suspended us in the busiest week of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) · ▲ 490 · [357 comments](https://news.ycombinator.com/item?id=50716345)
+- [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) · ▲ 448 · [79 comments](https://news.ycombinator.com/item?id=50702171)
+- [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) · ▲ 447 · [198 comments](https://news.ycombinator.com/item?id=50717029)
+- [Code-driven AI illustrations are more useful than images from image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) · ▲ 406 · [184 comments](https://news.ycombinator.com/item?id=50724017)
+- [Objections to "AI"](https://eugenrochko.com/robots) · ▲ 383 · [530 comments](https://news.ycombinator.com/item?id=50729515)
 
 ### 🗂️ Last 14 days
 
