@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-03)
 
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver) · ▲ 950 · [469 comments](https://news.ycombinator.com/item?id=50698903)
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ▲ 926 · [205 comments](https://news.ycombinator.com/item?id=50736464)
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ▲ 806 · [523 comments](https://news.ycombinator.com/item?id=50735572)
-- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) · ▲ 528 · [1522 comments](https://news.ycombinator.com/item?id=50730556)
-- [Anthropic suspended us in the busiest week of the year](https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/) · ▲ 506 · [372 comments](https://news.ycombinator.com/item?id=50716345)
+- [A fictional, and simplified, account of an AI-enabled attack](https://ai-killchain.airwars.org) · ▲ 526 · [392 comments](https://news.ycombinator.com/item?id=50742477)
+- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) · ▲ 274 · [79 comments](https://news.ycombinator.com/item?id=50740535)
+- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) · ▲ 241 · [190 comments](https://news.ycombinator.com/item?id=50713966)
+- [GameMaker adopts Godot's AI policy, hoping to establish consistency](https://gamemaker.io/en/blog/gamemaker-ai-contributions) · ▲ 236 · [266 comments](https://news.ycombinator.com/item?id=50729675)
+- [AI adoption is an org design problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem) · ▲ 185 · [169 comments](https://news.ycombinator.com/item?id=50733215)
 
 ### 🗂️ Last 14 days
 
