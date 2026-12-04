@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-03)
+### 🔥 Today's highlights (2026-12-04)
 
-- [A fictional, and simplified, account of an AI-enabled attack](https://ai-killchain.airwars.org) · ▲ 526 · [392 comments](https://news.ycombinator.com/item?id=50742477)
-- [Agent harnesses need their eBPF](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/) · ▲ 274 · [79 comments](https://news.ycombinator.com/item?id=50740535)
-- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) · ▲ 241 · [190 comments](https://news.ycombinator.com/item?id=50713966)
-- [GameMaker adopts Godot's AI policy, hoping to establish consistency](https://gamemaker.io/en/blog/gamemaker-ai-contributions) · ▲ 236 · [266 comments](https://news.ycombinator.com/item?id=50729675)
-- [AI adoption is an org design problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem) · ▲ 185 · [169 comments](https://news.ycombinator.com/item?id=50733215)
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ▲ 992 · [232 comments](https://news.ycombinator.com/item?id=50736464)
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ▲ 874 · [560 comments](https://news.ycombinator.com/item?id=50735572)
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) · ▲ 823 · [431 comments](https://news.ycombinator.com/item?id=50754860)
+- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) · ▲ 565 · [1732 comments](https://news.ycombinator.com/item?id=50730556)
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ▲ 559 · [369 comments](https://news.ycombinator.com/item?id=50762585)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-04](digests/2026/12/2026-12-04.md)
 - [2026-12-03](digests/2026/12/2026-12-03.md)
 - [2026-12-02](digests/2026/12/2026-12-02.md)
 - [2026-12-01](digests/2026/12/2026-12-01.md)
