@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-05)
 
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) · ▲ 993 · [233 comments](https://news.ycombinator.com/item?id=50736464)
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap) · ▲ 876 · [560 comments](https://news.ycombinator.com/item?id=50735572)
-- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) · ▲ 834 · [450 comments](https://news.ycombinator.com/item?id=50754860)
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ▲ 720 · [513 comments](https://news.ycombinator.com/item?id=50762585)
-- [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) · ▲ 566 · [1751 comments](https://news.ycombinator.com/item?id=50730556)
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · ▲ 788 · [405 comments](https://news.ycombinator.com/item?id=50768834)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ▲ 566 · [469 comments](https://news.ycombinator.com/item?id=50775641)
+- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) · ▲ 404 · [106 comments](https://news.ycombinator.com/item?id=50751970)
+- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) · ▲ 398 · [234 comments](https://news.ycombinator.com/item?id=50764475)
+- [Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off) · ▲ 267 · [151 comments](https://news.ycombinator.com/item?id=50760716)
 
 ### 🗂️ Last 14 days
 
