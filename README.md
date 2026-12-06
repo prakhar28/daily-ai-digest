@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-06)
 
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ▲ 984 · [672 comments](https://news.ycombinator.com/item?id=50762585)
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ▲ 953 · [685 comments](https://news.ycombinator.com/item?id=50775641)
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · ▲ 797 · [411 comments](https://news.ycombinator.com/item?id=50768834)
-- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) · ▲ 693 · [468 comments](https://news.ycombinator.com/item?id=50757517)
-- [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) · ▲ 613 · [349 comments](https://news.ycombinator.com/item?id=50760520)
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · ▲ 510 · [158 comments](https://news.ycombinator.com/item?id=50779419)
+- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · ▲ 497 · [234 comments](https://news.ycombinator.com/item?id=50783703)
+- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) · ▲ 387 · [137 comments](https://news.ycombinator.com/item?id=50781297)
+- [OpenAI's CFO reveals "$3B ad run rate" was annualized off one day](https://twitter.com/ns123abc/status/2128911006709457268) · ▲ 319 · [174 comments](https://news.ycombinator.com/item?id=50784182)
+- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) · ▲ 312 · [118 comments](https://news.ycombinator.com/item?id=50778976)
 
 ### 🗂️ Last 14 days
 
