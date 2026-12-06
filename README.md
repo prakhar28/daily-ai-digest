@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-05)
+### 🔥 Today's highlights (2026-12-06)
 
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · ▲ 788 · [405 comments](https://news.ycombinator.com/item?id=50768834)
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ▲ 566 · [469 comments](https://news.ycombinator.com/item?id=50775641)
-- [Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090](https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090) · ▲ 404 · [106 comments](https://news.ycombinator.com/item?id=50751970)
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) · ▲ 398 · [234 comments](https://news.ycombinator.com/item?id=50764475)
-- [Fears over OpenAI missing revenue targets prompt tech sell-off](https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off) · ▲ 267 · [151 comments](https://news.ycombinator.com/item?id=50760716)
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ▲ 984 · [672 comments](https://news.ycombinator.com/item?id=50762585)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ▲ 953 · [685 comments](https://news.ycombinator.com/item?id=50775641)
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · ▲ 797 · [411 comments](https://news.ycombinator.com/item?id=50768834)
+- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) · ▲ 693 · [468 comments](https://news.ycombinator.com/item?id=50757517)
+- [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) · ▲ 613 · [349 comments](https://news.ycombinator.com/item?id=50760520)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-06](digests/2026/12/2026-12-06.md)
 - [2026-12-05](digests/2026/12/2026-12-05.md)
 - [2026-12-04](digests/2026/12/2026-12-04.md)
 - [2026-12-03](digests/2026/12/2026-12-03.md)
