@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-07)
+### 🔥 Today's highlights (2026-12-08)
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ▲ 1222 · [816 comments](https://news.ycombinator.com/item?id=50775641)
-- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) · ▲ 996 · [677 comments](https://news.ycombinator.com/item?id=50762585)
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · ▲ 813 · [429 comments](https://news.ycombinator.com/item?id=50768834)
-- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · ▲ 786 · [285 comments](https://news.ycombinator.com/item?id=50783703)
-- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) · ▲ 717 · [486 comments](https://news.ycombinator.com/item?id=50757517)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ▲ 1248 · [831 comments](https://news.ycombinator.com/item?id=50775641)
+- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · ▲ 1098 · [349 comments](https://news.ycombinator.com/item?id=50783703)
+- [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) · ▲ 746 · [417 comments](https://news.ycombinator.com/item?id=50787332)
+- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) · ▲ 731 · [490 comments](https://news.ycombinator.com/item?id=50757517)
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · ▲ 698 · [205 comments](https://news.ycombinator.com/item?id=50779419)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-08](digests/2026/12/2026-12-08.md)
 - [2026-12-07](digests/2026/12/2026-12-07.md)
 - [2026-12-06](digests/2026/12/2026-12-06.md)
 - [2026-12-05](digests/2026/12/2026-12-05.md)
