@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-08)
 
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · ▲ 1248 · [831 comments](https://news.ycombinator.com/item?id=50775641)
-- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · ▲ 1098 · [349 comments](https://news.ycombinator.com/item?id=50783703)
-- [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) · ▲ 746 · [417 comments](https://news.ycombinator.com/item?id=50787332)
-- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) · ▲ 731 · [490 comments](https://news.ycombinator.com/item?id=50757517)
-- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · ▲ 698 · [205 comments](https://news.ycombinator.com/item?id=50779419)
+- [Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536) · ▲ 307 · [133 comments](https://news.ycombinator.com/item?id=50788570)
+- [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) · ▲ 305 · [273 comments](https://news.ycombinator.com/item?id=50796504)
+- [Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming](https://www.youtube.com/watch?v=-1AajkwngqM) · ▲ 263 · [88 comments](https://news.ycombinator.com/item?id=50755200)
+- [What AI math is like: a look into the sub-n-log-n multiplication algorithm](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html) · ▲ 245 · [99 comments](https://news.ycombinator.com/item?id=50792109)
+- [Sovereign Agents: The Pathway to Irreversible Loss of Control](https://www.cnas.org/publications/reports/sovereign-agents) · ▲ 151 · [125 comments](https://news.ycombinator.com/item?id=50790538)
 
 ### 🗂️ Last 14 days
 
