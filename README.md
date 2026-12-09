@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-09)
 
-- [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · ▲ 1134 · [363 comments](https://news.ycombinator.com/item?id=50783703)
-- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · ▲ 707 · [208 comments](https://news.ycombinator.com/item?id=50779419)
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ▲ 703 · [497 comments](https://news.ycombinator.com/item?id=50809071)
-- [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) · ▲ 551 · [286 comments](https://news.ycombinator.com/item?id=50812001)
-- [Ask HN: Is AI "Skill" Irrelevant?](https://news.ycombinator.com/item?id=50796504) · ▲ 481 · [433 comments](https://news.ycombinator.com/item?id=50796504)
+- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) · ▲ 304 · [114 comments](https://news.ycombinator.com/item?id=50813672)
+- [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) · ▲ 191 · [117 comments](https://news.ycombinator.com/item?id=50811663)
+- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/) · ▲ 171 · [23 comments](https://news.ycombinator.com/item?id=50803387)
+- [OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o](https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d) · ▲ 154 · [74 comments](https://news.ycombinator.com/item?id=50779738)
+- [Anthropic makes first payment in record £1.1B settlement](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html) · ▲ 148 · [103 comments](https://news.ycombinator.com/item?id=50809692)
 
 ### 🗂️ Last 14 days
 
