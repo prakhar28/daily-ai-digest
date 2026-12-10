@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-09)
+### 🔥 Today's highlights (2026-12-10)
 
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) · ▲ 304 · [114 comments](https://news.ycombinator.com/item?id=50813672)
-- [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) · ▲ 191 · [117 comments](https://news.ycombinator.com/item?id=50811663)
-- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/) · ▲ 171 · [23 comments](https://news.ycombinator.com/item?id=50803387)
-- [OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o](https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d) · ▲ 154 · [74 comments](https://news.ycombinator.com/item?id=50779738)
-- [Anthropic makes first payment in record £1.1B settlement](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html) · ▲ 148 · [103 comments](https://news.ycombinator.com/item?id=50809692)
+- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ▲ 1081 · [670 comments](https://news.ycombinator.com/item?id=50809071)
+- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) · ▲ 755 · [711 comments](https://news.ycombinator.com/item?id=50822944)
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · ▲ 711 · [211 comments](https://news.ycombinator.com/item?id=50779419)
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) · ▲ 612 · [196 comments](https://news.ycombinator.com/item?id=50810899)
+- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) · ▲ 502 · [168 comments](https://news.ycombinator.com/item?id=50823377)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-10](digests/2026/12/2026-12-10.md)
 - [2026-12-09](digests/2026/12/2026-12-09.md)
 - [2026-12-08](digests/2026/12/2026-12-08.md)
 - [2026-12-07](digests/2026/12/2026-12-07.md)
