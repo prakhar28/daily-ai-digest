@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-11)
+### 🔥 Today's highlights (2026-12-12)
 
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · ▲ 1106 · [677 comments](https://news.ycombinator.com/item?id=50809071)
-- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) · ▲ 842 · [781 comments](https://news.ycombinator.com/item?id=50822944)
-- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) · ▲ 717 · [211 comments](https://news.ycombinator.com/item?id=50779419)
-- [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) · ▲ 697 · [100 comments](https://news.ycombinator.com/item?id=50837516)
-- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) · ▲ 597 · [199 comments](https://news.ycombinator.com/item?id=50823377)
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · ▲ 1920 · [928 comments](https://news.ycombinator.com/item?id=50852005)
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ▲ 1301 · [727 comments](https://news.ycombinator.com/item?id=50857431)
+- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ▲ 1114 · [195 comments](https://news.ycombinator.com/item?id=50848787)
+- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · ▲ 942 · [182 comments](https://news.ycombinator.com/item?id=50850418)
+- [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · ▲ 940 · [484 comments](https://news.ycombinator.com/item?id=50847856)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-12](digests/2026/12/2026-12-12.md)
 - [2026-12-11](digests/2026/12/2026-12-11.md)
 - [2026-12-10](digests/2026/12/2026-12-10.md)
 - [2026-12-09](digests/2026/12/2026-12-09.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-01](digests/2026/12/2026-12-01.md)
 - [2026-11-30](digests/2026/11/2026-11-30.md)
 - [2026-11-29](digests/2026/11/2026-11-29.md)
-- [2026-11-28](digests/2026/11/2026-11-28.md)
 <!--DIGEST:END-->
 
 ---
