@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-15)
 
-- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) · ▲ 2170 · [907 comments](https://news.ycombinator.com/item?id=50889013)
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · ▲ 1772 · [1008 comments](https://news.ycombinator.com/item?id=50857431)
-- [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · ▲ 1163 · [203 comments](https://news.ycombinator.com/item?id=50848787)
-- [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/) · ▲ 699 · [258 comments](https://news.ycombinator.com/item?id=50869724)
-- [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747) · ▲ 629 · [711 comments](https://news.ycombinator.com/item?id=50890747)
+- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) · ▲ 786 · [219 comments](https://news.ycombinator.com/item?id=50863065)
+- [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160) · ▲ 283 · [445 comments](https://news.ycombinator.com/item?id=50894420)
+- [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) · ▲ 184 · [74 comments](https://news.ycombinator.com/item?id=50890044)
+- [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) · ▲ 145 · [27 comments](https://news.ycombinator.com/item?id=50891904)
+- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) · ▲ 141 · [127 comments](https://news.ycombinator.com/item?id=50899093)
 
 ### 🗂️ Last 14 days
 
