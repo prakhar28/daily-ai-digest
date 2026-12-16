@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-15)
+### 🔥 Today's highlights (2026-12-16)
 
-- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) · ▲ 786 · [219 comments](https://news.ycombinator.com/item?id=50863065)
-- [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160) · ▲ 283 · [445 comments](https://news.ycombinator.com/item?id=50894420)
-- [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) · ▲ 184 · [74 comments](https://news.ycombinator.com/item?id=50890044)
-- [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) · ▲ 145 · [27 comments](https://news.ycombinator.com/item?id=50891904)
-- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) · ▲ 141 · [127 comments](https://news.ycombinator.com/item?id=50899093)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) · ▲ 2333 · [999 comments](https://news.ycombinator.com/item?id=50889013)
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ▲ 914 · [435 comments](https://news.ycombinator.com/item?id=50899404)
+- [Gemini Agent](https://gemini.google/overview/agent/) · ▲ 625 · [319 comments](https://news.ycombinator.com/item?id=50893169)
+- [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) · ▲ 388 · [135 comments](https://news.ycombinator.com/item?id=50905666)
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) · ▲ 332 · [96 comments](https://news.ycombinator.com/item?id=50911482)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-16](digests/2026/12/2026-12-16.md)
 - [2026-12-15](digests/2026/12/2026-12-15.md)
 - [2026-12-14](digests/2026/12/2026-12-14.md)
 - [2026-12-13](digests/2026/12/2026-12-13.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-05](digests/2026/12/2026-12-05.md)
 - [2026-12-04](digests/2026/12/2026-12-04.md)
 - [2026-12-03](digests/2026/12/2026-12-03.md)
-- [2026-12-02](digests/2026/12/2026-12-02.md)
 <!--DIGEST:END-->
 
 ---
