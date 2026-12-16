@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-16)
 
-- [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) · ▲ 205 · [247 comments](https://news.ycombinator.com/item?id=50911359)
-- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) · ▲ 172 · [104 comments](https://news.ycombinator.com/item?id=50914441)
-- [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) · ▲ 159 · [30 comments](https://news.ycombinator.com/item?id=50891904)
-- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) · ▲ 148 · [138 comments](https://news.ycombinator.com/item?id=50899093)
-- [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en) · ▲ 128 · [63 comments](https://news.ycombinator.com/item?id=50899739)
+- [Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) · ▲ 104 · [69 comments](https://news.ycombinator.com/item?id=50912915)
+- [Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api) · ▲ 91 · [57 comments](https://news.ycombinator.com/item?id=50905922)
+- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739) · ▲ 83 · [45 comments](https://news.ycombinator.com/item?id=50891739)
+- [Generating Images Without Neural Networks: A Probabilistic Approach](https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69) · ▲ 72 · [6 comments](https://news.ycombinator.com/item?id=50855993)
+- [The Five Boxing Wizards Jump Quickly (open source AI writing detection)](https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly) · ▲ 70 · [52 comments](https://news.ycombinator.com/item?id=50865383)
 
 ### 🗂️ Last 14 days
 
