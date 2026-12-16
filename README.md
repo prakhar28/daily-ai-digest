@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-16)
 
-- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) · ▲ 2333 · [999 comments](https://news.ycombinator.com/item?id=50889013)
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ▲ 914 · [435 comments](https://news.ycombinator.com/item?id=50899404)
-- [Gemini Agent](https://gemini.google/overview/agent/) · ▲ 625 · [319 comments](https://news.ycombinator.com/item?id=50893169)
-- [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) · ▲ 388 · [135 comments](https://news.ycombinator.com/item?id=50905666)
-- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) · ▲ 332 · [96 comments](https://news.ycombinator.com/item?id=50911482)
+- [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) · ▲ 205 · [247 comments](https://news.ycombinator.com/item?id=50911359)
+- [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) · ▲ 172 · [104 comments](https://news.ycombinator.com/item?id=50914441)
+- [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) · ▲ 159 · [30 comments](https://news.ycombinator.com/item?id=50891904)
+- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) · ▲ 148 · [138 comments](https://news.ycombinator.com/item?id=50899093)
+- [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en) · ▲ 128 · [63 comments](https://news.ycombinator.com/item?id=50899739)
 
 ### 🗂️ Last 14 days
 
