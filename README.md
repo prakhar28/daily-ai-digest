@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-16)
+### 🔥 Today's highlights (2026-12-17)
 
-- [Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) · ▲ 104 · [69 comments](https://news.ycombinator.com/item?id=50912915)
-- [Browser in the Agent API](https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api) · ▲ 91 · [57 comments](https://news.ycombinator.com/item?id=50905922)
-- [Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web](https://news.ycombinator.com/item?id=50891739) · ▲ 83 · [45 comments](https://news.ycombinator.com/item?id=50891739)
-- [Generating Images Without Neural Networks: A Probabilistic Approach](https://medium.com/@sofiane.beloucif.contact/generating-images-without-neural-networks-a-probabilistic-approach-3a4ed5771a69) · ▲ 72 · [6 comments](https://news.ycombinator.com/item?id=50855993)
-- [The Five Boxing Wizards Jump Quickly (open source AI writing detection)](https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly) · ▲ 70 · [52 comments](https://news.ycombinator.com/item?id=50865383)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) · ▲ 2358 · [1009 comments](https://news.ycombinator.com/item?id=50889013)
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ▲ 942 · [453 comments](https://news.ycombinator.com/item?id=50899404)
+- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · ▲ 622 · [297 comments](https://news.ycombinator.com/item?id=50921547)
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) · ▲ 606 · [179 comments](https://news.ycombinator.com/item?id=50911482)
+- [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) · ▲ 548 · [220 comments](https://news.ycombinator.com/item?id=50921426)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
 - [2026-12-15](digests/2026/12/2026-12-15.md)
 - [2026-12-14](digests/2026/12/2026-12-14.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-06](digests/2026/12/2026-12-06.md)
 - [2026-12-05](digests/2026/12/2026-12-05.md)
 - [2026-12-04](digests/2026/12/2026-12-04.md)
-- [2026-12-03](digests/2026/12/2026-12-03.md)
 <!--DIGEST:END-->
 
 ---
