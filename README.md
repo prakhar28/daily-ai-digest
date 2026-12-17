@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-17)
 
-- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) · ▲ 2358 · [1009 comments](https://news.ycombinator.com/item?id=50889013)
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · ▲ 942 · [453 comments](https://news.ycombinator.com/item?id=50899404)
-- [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · ▲ 622 · [297 comments](https://news.ycombinator.com/item?id=50921547)
-- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) · ▲ 606 · [179 comments](https://news.ycombinator.com/item?id=50911482)
-- [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) · ▲ 548 · [220 comments](https://news.ycombinator.com/item?id=50921426)
+- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) · ▲ 1739 · [784 comments](https://news.ycombinator.com/item?id=50927814)
+- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · ▲ 599 · [254 comments](https://news.ycombinator.com/item?id=50921804)
+- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107) · ▲ 567 · [279 comments](https://news.ycombinator.com/item?id=50933107)
+- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) · ▲ 543 · [394 comments](https://news.ycombinator.com/item?id=50921788)
+- [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) · ▲ 451 · [130 comments](https://news.ycombinator.com/item?id=50927560)
 
 ### 🗂️ Last 14 days
 
