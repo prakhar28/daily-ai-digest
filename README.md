@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-17)
+### 🔥 Today's highlights (2026-12-18)
 
-- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) · ▲ 1739 · [784 comments](https://news.ycombinator.com/item?id=50927814)
-- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · ▲ 599 · [254 comments](https://news.ycombinator.com/item?id=50921804)
-- [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107) · ▲ 567 · [279 comments](https://news.ycombinator.com/item?id=50933107)
-- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) · ▲ 543 · [394 comments](https://news.ycombinator.com/item?id=50921788)
-- [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) · ▲ 451 · [130 comments](https://news.ycombinator.com/item?id=50927560)
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1598 · [376 comments](https://news.ycombinator.com/item?id=50940325)
+- [Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107) · ▲ 745 · [348 comments](https://news.ycombinator.com/item?id=50933107)
+- [Claude Conjectures](https://www.anthropic.com/conjectures) · ▲ 654 · [389 comments](https://news.ycombinator.com/item?id=50938868)
+- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · ▲ 626 · [272 comments](https://news.ycombinator.com/item?id=50921804)
+- [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) · ▲ 624 · [264 comments](https://news.ycombinator.com/item?id=50921426)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-18](digests/2026/12/2026-12-18.md)
 - [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
 - [2026-12-15](digests/2026/12/2026-12-15.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-07](digests/2026/12/2026-12-07.md)
 - [2026-12-06](digests/2026/12/2026-12-06.md)
 - [2026-12-05](digests/2026/12/2026-12-05.md)
-- [2026-12-04](digests/2026/12/2026-12-04.md)
 <!--DIGEST:END-->
 
 ---
