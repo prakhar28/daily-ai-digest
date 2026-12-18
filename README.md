@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-18)
 
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1598 · [376 comments](https://news.ycombinator.com/item?id=50940325)
-- [Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107) · ▲ 745 · [348 comments](https://news.ycombinator.com/item?id=50933107)
-- [Claude Conjectures](https://www.anthropic.com/conjectures) · ▲ 654 · [389 comments](https://news.ycombinator.com/item?id=50938868)
-- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · ▲ 626 · [272 comments](https://news.ycombinator.com/item?id=50921804)
-- [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) · ▲ 624 · [264 comments](https://news.ycombinator.com/item?id=50921426)
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · ▲ 485 · [415 comments](https://news.ycombinator.com/item?id=50953587)
+- [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) · ▲ 452 · [197 comments](https://news.ycombinator.com/item?id=50938539)
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) · ▲ 450 · [315 comments](https://news.ycombinator.com/item?id=50953345)
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) · ▲ 426 · [162 comments](https://news.ycombinator.com/item?id=50948647)
+- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) · ▲ 336 · [152 comments](https://news.ycombinator.com/item?id=50953208)
 
 ### 🗂️ Last 14 days
 
