@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-18)
+### 🔥 Today's highlights (2026-12-19)
 
-- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · ▲ 485 · [415 comments](https://news.ycombinator.com/item?id=50953587)
-- [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) · ▲ 452 · [197 comments](https://news.ycombinator.com/item?id=50938539)
-- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) · ▲ 450 · [315 comments](https://news.ycombinator.com/item?id=50953345)
-- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) · ▲ 426 · [162 comments](https://news.ycombinator.com/item?id=50948647)
-- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) · ▲ 336 · [152 comments](https://news.ycombinator.com/item?id=50953208)
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1667 · [392 comments](https://news.ycombinator.com/item?id=50940325)
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · ▲ 777 · [631 comments](https://news.ycombinator.com/item?id=50953587)
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) · ▲ 756 · [418 comments](https://news.ycombinator.com/item?id=50953345)
+- [Claude Conjectures](https://www.anthropic.com/conjectures) · ▲ 671 · [405 comments](https://news.ycombinator.com/item?id=50938868)
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ▲ 646 · [235 comments](https://news.ycombinator.com/item?id=50965083)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-19](digests/2026/12/2026-12-19.md)
 - [2026-12-18](digests/2026/12/2026-12-18.md)
 - [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-08](digests/2026/12/2026-12-08.md)
 - [2026-12-07](digests/2026/12/2026-12-07.md)
 - [2026-12-06](digests/2026/12/2026-12-06.md)
-- [2026-12-05](digests/2026/12/2026-12-05.md)
 <!--DIGEST:END-->
 
 ---
