@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-19)
 
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1667 · [392 comments](https://news.ycombinator.com/item?id=50940325)
-- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · ▲ 777 · [631 comments](https://news.ycombinator.com/item?id=50953587)
-- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) · ▲ 756 · [418 comments](https://news.ycombinator.com/item?id=50953345)
-- [Claude Conjectures](https://www.anthropic.com/conjectures) · ▲ 671 · [405 comments](https://news.ycombinator.com/item?id=50938868)
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ▲ 646 · [235 comments](https://news.ycombinator.com/item?id=50965083)
+- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ▲ 1207 · [330 comments](https://news.ycombinator.com/item?id=50966598)
+- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) · ▲ 467 · [204 comments](https://news.ycombinator.com/item?id=50953208)
+- [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) · ▲ 405 · [115 comments](https://news.ycombinator.com/item?id=50956530)
+- [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) · ▲ 306 · [191 comments](https://news.ycombinator.com/item?id=50964854)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) · ▲ 293 · [124 comments](https://news.ycombinator.com/item?id=50947359)
 
 ### 🗂️ Last 14 days
 
