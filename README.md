@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-21)
 
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · ▲ 2923 · [961 comments](https://news.ycombinator.com/item?id=50965083)
-- [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) · ▲ 2146 · [528 comments](https://news.ycombinator.com/item?id=50966598)
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · ▲ 1695 · [398 comments](https://news.ycombinator.com/item?id=50940325)
-- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · ▲ 1675 · [884 comments](https://news.ycombinator.com/item?id=50983207)
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ▲ 1619 · [654 comments](https://news.ycombinator.com/item?id=50976255)
+- [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) · ▲ 570 · [272 comments](https://news.ycombinator.com/item?id=50983734)
+- [OpenAI Voyager](https://openai.com/index/voyager/) · ▲ 505 · [371 comments](https://news.ycombinator.com/item?id=50990681)
+- [Claude sabotaged latest Strata release?](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) · ▲ 393 · [84 comments](https://news.ycombinator.com/item?id=50994725)
+- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) · ▲ 315 · [148 comments](https://news.ycombinator.com/item?id=50990663)
+- [EY study finds AI value is lost where work hasn’t been redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) · ▲ 311 · [214 comments](https://news.ycombinator.com/item?id=50984235)
 
 ### 🗂️ Last 14 days
 
