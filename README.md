@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-21)
+### 🔥 Today's highlights (2026-12-22)
 
-- [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) · ▲ 570 · [272 comments](https://news.ycombinator.com/item?id=50983734)
-- [OpenAI Voyager](https://openai.com/index/voyager/) · ▲ 505 · [371 comments](https://news.ycombinator.com/item?id=50990681)
-- [Claude sabotaged latest Strata release?](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) · ▲ 393 · [84 comments](https://news.ycombinator.com/item?id=50994725)
-- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) · ▲ 315 · [148 comments](https://news.ycombinator.com/item?id=50990663)
-- [EY study finds AI value is lost where work hasn’t been redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) · ▲ 311 · [214 comments](https://news.ycombinator.com/item?id=50984235)
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ▲ 1654 · [654 comments](https://news.ycombinator.com/item?id=50976255)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1586 · [477 comments](https://news.ycombinator.com/item?id=51002442)
+- [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) · ▲ 1229 · [338 comments](https://news.ycombinator.com/item?id=51002983)
+- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) · ▲ 1206 · [522 comments](https://news.ycombinator.com/item?id=51004044)
+- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) · ▲ 1167 · [603 comments](https://news.ycombinator.com/item?id=51000839)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
 - [2026-12-19](digests/2026/12/2026-12-19.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-11](digests/2026/12/2026-12-11.md)
 - [2026-12-10](digests/2026/12/2026-12-10.md)
 - [2026-12-09](digests/2026/12/2026-12-09.md)
-- [2026-12-08](digests/2026/12/2026-12-08.md)
 <!--DIGEST:END-->
 
 ---
