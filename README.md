@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-22)
+### 🔥 Today's highlights (2026-12-23)
 
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · ▲ 1654 · [654 comments](https://news.ycombinator.com/item?id=50976255)
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1586 · [477 comments](https://news.ycombinator.com/item?id=51002442)
-- [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) · ▲ 1229 · [338 comments](https://news.ycombinator.com/item?id=51002983)
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) · ▲ 1206 · [522 comments](https://news.ycombinator.com/item?id=51004044)
-- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) · ▲ 1167 · [603 comments](https://news.ycombinator.com/item?id=51000839)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1734 · [519 comments](https://news.ycombinator.com/item?id=51002442)
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ▲ 1548 · [324 comments](https://news.ycombinator.com/item?id=51008586)
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) · ▲ 1529 · [668 comments](https://news.ycombinator.com/item?id=51019938)
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ▲ 1353 · [541 comments](https://news.ycombinator.com/item?id=51002896)
+- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) · ▲ 1305 · [577 comments](https://news.ycombinator.com/item?id=51004044)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-23](digests/2026/12/2026-12-23.md)
 - [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-12](digests/2026/12/2026-12-12.md)
 - [2026-12-11](digests/2026/12/2026-12-11.md)
 - [2026-12-10](digests/2026/12/2026-12-10.md)
-- [2026-12-09](digests/2026/12/2026-12-09.md)
 <!--DIGEST:END-->
 
 ---
