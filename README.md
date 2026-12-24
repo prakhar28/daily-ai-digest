@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-24)
 
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1757 · [523 comments](https://news.ycombinator.com/item?id=51002442)
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ▲ 1582 · [333 comments](https://news.ycombinator.com/item?id=51008586)
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ▲ 1385 · [555 comments](https://news.ycombinator.com/item?id=51002896)
-- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) · ▲ 1231 · [657 comments](https://news.ycombinator.com/item?id=51000839)
-- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · ▲ 879 · [522 comments](https://news.ycombinator.com/item?id=51036170)
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ▲ 729 · [275 comments](https://news.ycombinator.com/item?id=51027595)
+- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) · ▲ 382 · [144 comments](https://news.ycombinator.com/item?id=51042083)
+- [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) · ▲ 337 · [210 comments](https://news.ycombinator.com/item?id=51036911)
+- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) · ▲ 330 · [107 comments](https://news.ycombinator.com/item?id=51022963)
+- [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · ▲ 228 · [201 comments](https://news.ycombinator.com/item?id=51019266)
 
 ### 🗂️ Last 14 days
 
