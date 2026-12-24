@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-23)
+### 🔥 Today's highlights (2026-12-24)
 
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1734 · [519 comments](https://news.ycombinator.com/item?id=51002442)
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ▲ 1548 · [324 comments](https://news.ycombinator.com/item?id=51008586)
-- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) · ▲ 1529 · [668 comments](https://news.ycombinator.com/item?id=51019938)
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ▲ 1353 · [541 comments](https://news.ycombinator.com/item?id=51002896)
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) · ▲ 1305 · [577 comments](https://news.ycombinator.com/item?id=51004044)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1757 · [523 comments](https://news.ycombinator.com/item?id=51002442)
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ▲ 1582 · [333 comments](https://news.ycombinator.com/item?id=51008586)
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ▲ 1385 · [555 comments](https://news.ycombinator.com/item?id=51002896)
+- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) · ▲ 1231 · [657 comments](https://news.ycombinator.com/item?id=51000839)
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · ▲ 879 · [522 comments](https://news.ycombinator.com/item?id=51036170)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
 - [2026-12-22](digests/2026/12/2026-12-22.md)
 - [2026-12-21](digests/2026/12/2026-12-21.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-13](digests/2026/12/2026-12-13.md)
 - [2026-12-12](digests/2026/12/2026-12-12.md)
 - [2026-12-11](digests/2026/12/2026-12-11.md)
-- [2026-12-10](digests/2026/12/2026-12-10.md)
 <!--DIGEST:END-->
 
 ---
