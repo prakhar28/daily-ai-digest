@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-25)
 
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ▲ 1872 · [657 comments](https://news.ycombinator.com/item?id=51027595)
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1764 · [524 comments](https://news.ycombinator.com/item?id=51002442)
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ▲ 1590 · [335 comments](https://news.ycombinator.com/item?id=51008586)
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ▲ 1409 · [559 comments](https://news.ycombinator.com/item?id=51002896)
-- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · ▲ 1262 · [748 comments](https://news.ycombinator.com/item?id=51036170)
+- [Inference Cooperative](https://docs.inference.coop/) · ▲ 235 · [92 comments](https://news.ycombinator.com/item?id=51050669)
+- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) · ▲ 220 · [155 comments](https://news.ycombinator.com/item?id=51050528)
+- [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) · ▲ 217 · [108 comments](https://news.ycombinator.com/item?id=51028083)
+- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) · ▲ 89 · [72 comments](https://news.ycombinator.com/item?id=51053188)
+- [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) · ▲ 65 · [12 comments](https://news.ycombinator.com/item?id=51050198)
 
 ### 🗂️ Last 14 days
 
