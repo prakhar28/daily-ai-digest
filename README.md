@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-25)
+### 🔥 Today's highlights (2026-12-26)
 
-- [Inference Cooperative](https://docs.inference.coop/) · ▲ 235 · [92 comments](https://news.ycombinator.com/item?id=51050669)
-- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) · ▲ 220 · [155 comments](https://news.ycombinator.com/item?id=51050528)
-- [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) · ▲ 217 · [108 comments](https://news.ycombinator.com/item?id=51028083)
-- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) · ▲ 89 · [72 comments](https://news.ycombinator.com/item?id=51053188)
-- [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) · ▲ 65 · [12 comments](https://news.ycombinator.com/item?id=51050198)
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ▲ 1899 · [681 comments](https://news.ycombinator.com/item?id=51027595)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1767 · [524 comments](https://news.ycombinator.com/item?id=51002442)
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ▲ 1592 · [335 comments](https://news.ycombinator.com/item?id=51008586)
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · ▲ 1409 · [559 comments](https://news.ycombinator.com/item?id=51002896)
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · ▲ 1270 · [748 comments](https://news.ycombinator.com/item?id=51036170)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-26](digests/2026/12/2026-12-26.md)
 - [2026-12-25](digests/2026/12/2026-12-25.md)
 - [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-15](digests/2026/12/2026-12-15.md)
 - [2026-12-14](digests/2026/12/2026-12-14.md)
 - [2026-12-13](digests/2026/12/2026-12-13.md)
-- [2026-12-12](digests/2026/12/2026-12-12.md)
 <!--DIGEST:END-->
 
 ---
