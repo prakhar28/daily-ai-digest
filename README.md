@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-27)
 
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ▲ 1997 · [726 comments](https://news.ycombinator.com/item?id=51027595)
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · ▲ 1770 · [528 comments](https://news.ycombinator.com/item?id=51002442)
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · ▲ 1592 · [335 comments](https://news.ycombinator.com/item?id=51008586)
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ▲ 780 · [329 comments](https://news.ycombinator.com/item?id=51062875)
-- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) · ▲ 464 · [289 comments](https://news.ycombinator.com/item?id=51053188)
+- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) · ▲ 384 · [216 comments](https://news.ycombinator.com/item?id=51072023)
+- [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) · ▲ 215 · [223 comments](https://news.ycombinator.com/item?id=51058031)
+- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) · ▲ 210 · [337 comments](https://news.ycombinator.com/item?id=51063812)
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) · ▲ 206 · [132 comments](https://news.ycombinator.com/item?id=51073598)
+- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) · ▲ 118 · [59 comments](https://news.ycombinator.com/item?id=51070459)
 
 ### 🗂️ Last 14 days
 
