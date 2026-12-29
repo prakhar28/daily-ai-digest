@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-29)
 
-- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · ▲ 1066 · [742 comments](https://news.ycombinator.com/item?id=51097445)
-- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) · ▲ 856 · [407 comments](https://news.ycombinator.com/item?id=51093131)
-- [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) · ▲ 754 · [327 comments](https://news.ycombinator.com/item?id=51104148)
-- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) · ▲ 622 · [352 comments](https://news.ycombinator.com/item?id=51102198)
-- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) · ▲ 569 · [224 comments](https://news.ycombinator.com/item?id=51101985)
+- [Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil) · ▲ 580 · [244 comments](https://news.ycombinator.com/item?id=51107845)
+- [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) · ▲ 223 · [48 comments](https://news.ycombinator.com/item?id=51086720)
+- [Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model](https://kantiai.com/) · ▲ 207 · [77 comments](https://news.ycombinator.com/item?id=51104266)
+- [Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) · ▲ 182 · [46 comments](https://news.ycombinator.com/item?id=51101800)
+- [What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/) · ▲ 177 · [26 comments](https://news.ycombinator.com/item?id=51104907)
 
 ### 🗂️ Last 14 days
 
