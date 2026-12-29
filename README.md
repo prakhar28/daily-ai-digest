@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-29)
 
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ▲ 2964 · [778 comments](https://news.ycombinator.com/item?id=51080837)
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ▲ 2014 · [739 comments](https://news.ycombinator.com/item?id=51027595)
-- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ▲ 1893 · [552 comments](https://news.ycombinator.com/item?id=51086611)
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ▲ 1201 · [476 comments](https://news.ycombinator.com/item?id=51062875)
-- [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) · ▲ 778 · [272 comments](https://news.ycombinator.com/item?id=51093851)
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · ▲ 1066 · [742 comments](https://news.ycombinator.com/item?id=51097445)
+- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) · ▲ 856 · [407 comments](https://news.ycombinator.com/item?id=51093131)
+- [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) · ▲ 754 · [327 comments](https://news.ycombinator.com/item?id=51104148)
+- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) · ▲ 622 · [352 comments](https://news.ycombinator.com/item?id=51102198)
+- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) · ▲ 569 · [224 comments](https://news.ycombinator.com/item?id=51101985)
 
 ### 🗂️ Last 14 days
 
