@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-28)
+### 🔥 Today's highlights (2026-12-29)
 
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ▲ 2764 · [738 comments](https://news.ycombinator.com/item?id=51080837)
-- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ▲ 2013 · [738 comments](https://news.ycombinator.com/item?id=51027595)
-- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ▲ 1672 · [505 comments](https://news.ycombinator.com/item?id=51086611)
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ▲ 1198 · [474 comments](https://news.ycombinator.com/item?id=51062875)
-- [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) · ▲ 581 · [420 comments](https://news.ycombinator.com/item?id=51079241)
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · ▲ 2964 · [778 comments](https://news.ycombinator.com/item?id=51080837)
+- [Open-source AI backers are organizing for a Washington fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight) · ▲ 2014 · [739 comments](https://news.ycombinator.com/item?id=51027595)
+- [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) · ▲ 1893 · [552 comments](https://news.ycombinator.com/item?id=51086611)
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · ▲ 1201 · [476 comments](https://news.ycombinator.com/item?id=51062875)
+- [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) · ▲ 778 · [272 comments](https://news.ycombinator.com/item?id=51093851)
 
 ### 🗂️ Last 14 days
 
+- [2026-12-29](digests/2026/12/2026-12-29.md)
 - [2026-12-28](digests/2026/12/2026-12-28.md)
 - [2026-12-27](digests/2026/12/2026-12-27.md)
 - [2026-12-26](digests/2026/12/2026-12-26.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-18](digests/2026/12/2026-12-18.md)
 - [2026-12-17](digests/2026/12/2026-12-17.md)
 - [2026-12-16](digests/2026/12/2026-12-16.md)
-- [2026-12-15](digests/2026/12/2026-12-15.md)
 <!--DIGEST:END-->
 
 ---
