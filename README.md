@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2026-12-31)
 
-- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) · ▲ 1417 · [606 comments](https://news.ycombinator.com/item?id=51114459)
-- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · ▲ 1130 · [793 comments](https://news.ycombinator.com/item?id=51097445)
-- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) · ▲ 1114 · [234 comments](https://news.ycombinator.com/item?id=51120884)
-- [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) · ▲ 1040 · [452 comments](https://news.ycombinator.com/item?id=51104148)
-- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) · ▲ 691 · [187 comments](https://news.ycombinator.com/item?id=51120843)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) · ▲ 529 · [517 comments](https://news.ycombinator.com/item?id=51134890)
+- [Every new Democrat in the House has campaign money from people at Anthropic](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic) · ▲ 291 · [169 comments](https://news.ycombinator.com/item?id=51137223)
+- [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) · ▲ 286 · [50 comments](https://news.ycombinator.com/item?id=51131787)
+- [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/) · ▲ 244 · [244 comments](https://news.ycombinator.com/item?id=51133791)
+- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) · ▲ 233 · [141 comments](https://news.ycombinator.com/item?id=51132881)
 
 ### 🗂️ Last 14 days
 
