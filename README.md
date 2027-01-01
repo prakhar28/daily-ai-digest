@@ -10,16 +10,17 @@ A small automated pipeline that curates the most-discussed **AI / LLM** and tech
 Built with plain Python (stdlib only) and GitHub Actions. It's the data-collection side of **Byte**, a "useful scrolling" app I'm building that serves bite-sized AI news cards instead of a social feed.
 
 <!--DIGEST:START-->
-### 🔥 Today's highlights (2026-12-31)
+### 🔥 Today's highlights (2027-01-01)
 
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) · ▲ 529 · [517 comments](https://news.ycombinator.com/item?id=51134890)
-- [Every new Democrat in the House has campaign money from people at Anthropic](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic) · ▲ 291 · [169 comments](https://news.ycombinator.com/item?id=51137223)
-- [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) · ▲ 286 · [50 comments](https://news.ycombinator.com/item?id=51131787)
-- [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/) · ▲ 244 · [244 comments](https://news.ycombinator.com/item?id=51133791)
-- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) · ▲ 233 · [141 comments](https://news.ycombinator.com/item?id=51132881)
+- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) · ▲ 1128 · [238 comments](https://news.ycombinator.com/item?id=51120884)
+- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) · ▲ 703 · [189 comments](https://news.ycombinator.com/item?id=51120843)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) · ▲ 697 · [542 comments](https://news.ycombinator.com/item?id=51134890)
+- [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) · ▲ 560 · [445 comments](https://news.ycombinator.com/item?id=51121955)
+- [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) · ▲ 499 · [512 comments](https://news.ycombinator.com/item?id=51130327)
 
 ### 🗂️ Last 14 days
 
+- [2027-01-01](digests/2027/01/2027-01-01.md)
 - [2026-12-31](digests/2026/12/2026-12-31.md)
 - [2026-12-30](digests/2026/12/2026-12-30.md)
 - [2026-12-29](digests/2026/12/2026-12-29.md)
@@ -33,7 +34,6 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 - [2026-12-21](digests/2026/12/2026-12-21.md)
 - [2026-12-20](digests/2026/12/2026-12-20.md)
 - [2026-12-19](digests/2026/12/2026-12-19.md)
-- [2026-12-18](digests/2026/12/2026-12-18.md)
 <!--DIGEST:END-->
 
 ---
