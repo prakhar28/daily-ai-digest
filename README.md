@@ -12,11 +12,11 @@ Built with plain Python (stdlib only) and GitHub Actions. It's the data-collecti
 <!--DIGEST:START-->
 ### 🔥 Today's highlights (2027-01-01)
 
-- [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) · ▲ 1128 · [238 comments](https://news.ycombinator.com/item?id=51120884)
-- [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) · ▲ 703 · [189 comments](https://news.ycombinator.com/item?id=51120843)
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) · ▲ 697 · [542 comments](https://news.ycombinator.com/item?id=51134890)
-- [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) · ▲ 560 · [445 comments](https://news.ycombinator.com/item?id=51121955)
-- [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) · ▲ 499 · [512 comments](https://news.ycombinator.com/item?id=51130327)
+- [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409) · ▲ 527 · [343 comments](https://news.ycombinator.com/item?id=51139409)
+- [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) · ▲ 390 · [256 comments](https://news.ycombinator.com/item?id=51145835)
+- [Silicon Valley's obsession with AI looks a lot like religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) · ▲ 371 · [315 comments](https://news.ycombinator.com/item?id=51147543)
+- ["Good Enough" Local Inference on Mac](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/) · ▲ 278 · [158 comments](https://news.ycombinator.com/item?id=51132881)
+- [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) · ▲ 208 · [171 comments](https://news.ycombinator.com/item?id=51139415)
 
 ### 🗂️ Last 14 days
 
